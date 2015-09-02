@@ -12,10 +12,6 @@ This will be random notes about my DisplayPort implementation.
 == Interesting web pages: ==
 
 
-http://www.alterawiki.com/wiki/DisplayPort_Design_Example_(TX-Only)
+http://www.alterawiki.com/wiki/DisplayPort_Design_Example_(TX-Only) Contains a log of the link setup process.
 
-Contains a log of the link setup process.
-
-http://billauer.co.il/blog/2015/07/displayport-tu-msa/
-
-Interesting notes 
+http://billauer.co.il/blog/2015/07/displayport-tu-msa/ Interesting notes 
