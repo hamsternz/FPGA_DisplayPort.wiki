@@ -4,10 +4,7 @@ This will be random notes about my DisplayPort implementation.
 
 == My current worries are: ==
 
-* Requires control of voltage swings (negotiated during training)
-* Requires control of preemphasis  (negotiated during training)
-* Switching link rates between 2.70Gb/s and 1.62 Gb/s off of the reference clock
-
+* I have none. It works!
 
 == Interesting web pages: ==
 
